@@ -1,0 +1,10 @@
+x_dim
+y_dim
+NSEW
+#_egress
+#_window
+#_ops
+Sqft
+DrLastName
+Project_type
+Practice_type
